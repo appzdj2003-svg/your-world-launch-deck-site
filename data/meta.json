@@ -1,1 +1,1 @@
-{"prevFetchedAt": "2027-01-01T00:31:00Z", "lastAttempt": "2027-01-01T00:51:17Z", "lastOk": "2027-01-01T00:51:17Z", "lastError": null, "count": 38, "mode": "scheduled", "ll2Calls": ["2027-01-01T00:31:00Z", "2027-01-01T00:31:00Z", "2027-01-01T00:51:17Z"], "ll2CallsLastHour": 3}
+{"prevFetchedAt": "2027-01-01T00:31:00Z", "lastAttempt": "2027-01-01T01:11:51Z", "lastOk": "2027-01-01T01:11:51Z", "lastError": null, "count": 38, "mode": "scheduled", "ll2Calls": ["2027-01-01T00:31:00Z", "2027-01-01T00:31:00Z", "2027-01-01T00:51:17Z", "2027-01-01T01:11:51Z"], "ll2CallsLastHour": 4}
